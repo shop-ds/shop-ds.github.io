@@ -518,6 +518,22 @@
       "download_page": "dl/seo-blog-posts-for-small-business-write-to-answer-search-naB6gbe8PyJG/",
       "stripe_product_id": "prod_ViRSsYF7ek8Mhd",
       "stripe_payment_link": "https://buy.stripe.com/eVqbIUgIs6Ujbl682Y8ww0x"
+    },
+    {
+      "id": "CC-33",
+      "n": 33,
+      "slug": "get-found-in-ai-search-answer-the-questions-buyers-ask",
+      "title": "Get Found in AI Search: Answer the Questions Buyers Ask",
+      "area": "M",
+      "area_name": "AI for websites, SEO & being found",
+      "promise": "Turn the questions buyers already ask into pages that search and AI tools can quote.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/get-found-in-ai-search-answer-the-questions-buyers-ask.png",
+      "pdf_file": "Coaching-Codex_get-found-in-ai-search-answer-the-questions-buyers-ask.pdf",
+      "download_token": "LUZ55QPztVuL",
+      "download_page": "dl/get-found-in-ai-search-answer-the-questions-buyers-ask-LUZ55QPztVuL/",
+      "stripe_product_id": "prod_ViiX0U3XcLIahP",
+      "stripe_payment_link": "https://buy.stripe.com/6oUeV677S4Mb0Gs0Aw8ww0y"
     }
   ],
   "bundles": [
