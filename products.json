@@ -502,6 +502,22 @@
       "download_page": "dl/ai-writing-that-does-not-sound-like-ai-edit-and-fact-check-wlQPvcLiFOPf/",
       "stripe_product_id": "prod_VhyA4FaOZDPmgn",
       "stripe_payment_link": "https://buy.stripe.com/eVq3co8bWemL9cYfvq8ww0w"
+    },
+    {
+      "id": "CC-32",
+      "n": 32,
+      "slug": "seo-blog-posts-for-small-business-write-to-answer-search",
+      "title": "SEO Blog Posts for Small Business: Write to Answer Search",
+      "area": "M",
+      "area_name": "AI for websites, SEO & being found",
+      "promise": "Plan and draft posts that answer real customer questions.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/seo-blog-posts-for-small-business-write-to-answer-search.png",
+      "pdf_file": "Coaching-Codex_seo-blog-posts-for-small-business-write-to-answer-search.pdf",
+      "download_token": "naB6gbe8PyJG",
+      "download_page": "dl/seo-blog-posts-for-small-business-write-to-answer-search-naB6gbe8PyJG/",
+      "stripe_product_id": "prod_ViRSsYF7ek8Mhd",
+      "stripe_payment_link": "https://buy.stripe.com/eVqbIUgIs6Ujbl682Y8ww0x"
     }
   ],
   "bundles": [
