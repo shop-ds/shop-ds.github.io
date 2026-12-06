@@ -630,6 +630,22 @@
       "download_page": "dl/case-studies-and-testimonials-turn-happy-clients-into-proof-s9HOKLeIix95/",
       "stripe_product_id": "prod_Vkxrnn3O8C2tdq",
       "stripe_payment_link": "https://buy.stripe.com/6oU6oA8bW92rexi1EA8ww0E"
+    },
+    {
+      "id": "CC-40",
+      "n": 40,
+      "slug": "design-an-offer-and-lead-magnet-with-ai",
+      "title": "Design an Offer and Lead Magnet with AI",
+      "area": "P",
+      "area_name": "AI for research, offers & proof",
+      "promise": "Shape a clear offer and a useful freebie that fits your business.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/design-an-offer-and-lead-magnet-with-ai.png",
+      "pdf_file": "Coaching-Codex_design-an-offer-and-lead-magnet-with-ai.pdf",
+      "download_token": "XQdBk9KTYZmF",
+      "download_page": "dl/design-an-offer-and-lead-magnet-with-ai-XQdBk9KTYZmF/",
+      "stripe_product_id": "prod_VlLAH2iCyHDo4G",
+      "stripe_payment_link": "https://buy.stripe.com/cNi7sEbo8ceD2OA4QM8ww0F"
     }
   ],
   "bundles": [
