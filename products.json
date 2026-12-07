@@ -646,6 +646,22 @@
       "download_page": "dl/design-an-offer-and-lead-magnet-with-ai-XQdBk9KTYZmF/",
       "stripe_product_id": "prod_VlLAH2iCyHDo4G",
       "stripe_payment_link": "https://buy.stripe.com/cNi7sEbo8ceD2OA4QM8ww0F"
+    },
+    {
+      "id": "CC-41",
+      "n": 41,
+      "slug": "pricing-pages-and-packages-explain-what-things-cost-clearly",
+      "title": "Pricing Pages and Packages: Explain What Things Cost, Clearly",
+      "area": "P",
+      "area_name": "AI for research, offers & proof",
+      "promise": "Write pricing copy from your real numbers; AI helps you explain, not invent, prices.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/pricing-pages-and-packages-explain-what-things-cost-clearly.png",
+      "pdf_file": "Coaching-Codex_pricing-pages-and-packages-explain-what-things-cost-clearly.pdf",
+      "download_token": "z5LSgyYrrL43",
+      "download_page": "dl/pricing-pages-and-packages-explain-what-things-cost-clearly-z5LSgyYrrL43/",
+      "stripe_product_id": "prod_VliQZ48bzfk9pX",
+      "stripe_payment_link": "https://buy.stripe.com/00wdR2dwg92rfBmcje8ww0G"
     }
   ],
   "bundles": [
