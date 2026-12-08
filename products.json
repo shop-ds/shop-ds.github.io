@@ -662,6 +662,22 @@
       "download_page": "dl/pricing-pages-and-packages-explain-what-things-cost-clearly-z5LSgyYrrL43/",
       "stripe_product_id": "prod_VliQZ48bzfk9pX",
       "stripe_payment_link": "https://buy.stripe.com/00wdR2dwg92rfBmcje8ww0G"
+    },
+    {
+      "id": "CC-42",
+      "n": 42,
+      "slug": "pitch-decks-with-ai-from-rough-notes-to-a-clear-story",
+      "title": "Pitch Decks with AI: From Rough Notes to a Clear Story",
+      "area": "Q",
+      "area_name": "AI for presentations, photos & voice notes",
+      "promise": "Turn a rough outline into a slide-by-slide deck you can present.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/pitch-decks-with-ai-from-rough-notes-to-a-clear-story.png",
+      "pdf_file": "Coaching-Codex_pitch-decks-with-ai-from-rough-notes-to-a-clear-story.pdf",
+      "download_token": "NZAbGng8tdF4",
+      "download_page": "dl/pitch-decks-with-ai-from-rough-notes-to-a-clear-story-NZAbGng8tdF4/",
+      "stripe_product_id": "prod_Vm5ZQMnR1xcICV",
+      "stripe_payment_link": "https://buy.stripe.com/7sY8wI3VG5QfgFq3MI8ww0H"
     }
   ],
   "bundles": [
