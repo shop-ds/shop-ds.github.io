@@ -678,6 +678,22 @@
       "download_page": "dl/pitch-decks-with-ai-from-rough-notes-to-a-clear-story-NZAbGng8tdF4/",
       "stripe_product_id": "prod_Vm5ZQMnR1xcICV",
       "stripe_payment_link": "https://buy.stripe.com/7sY8wI3VG5QfgFq3MI8ww0H"
+    },
+    {
+      "id": "CC-43",
+      "n": 43,
+      "slug": "product-photos-and-before-after-images-with-ai-honestly",
+      "title": "Product Photos and Before-After Images with AI, Honestly",
+      "area": "Q",
+      "area_name": "AI for presentations, photos & voice notes",
+      "promise": "Create useful product and process images without faking what you sell.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/product-photos-and-before-after-images-with-ai-honestly.png",
+      "pdf_file": "Coaching-Codex_product-photos-and-before-after-images-with-ai-honestly.pdf",
+      "download_token": "d89f5ccwsTYf",
+      "download_page": "dl/product-photos-and-before-after-images-with-ai-honestly-d89f5ccwsTYf/",
+      "stripe_product_id": "prod_VmSpjVARwcaMhz",
+      "stripe_payment_link": "https://buy.stripe.com/00w4gs3VG7YngFq82Y8ww0I"
     }
   ],
   "bundles": [
