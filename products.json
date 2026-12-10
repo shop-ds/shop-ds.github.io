@@ -694,6 +694,22 @@
       "download_page": "dl/product-photos-and-before-after-images-with-ai-honestly-d89f5ccwsTYf/",
       "stripe_product_id": "prod_VmSpjVARwcaMhz",
       "stripe_payment_link": "https://buy.stripe.com/00w4gs3VG7YngFq82Y8ww0I"
+    },
+    {
+      "id": "CC-44",
+      "n": 44,
+      "slug": "voice-notes-to-finished-content-talk-then-let-ai-draft",
+      "title": "Voice Notes to Finished Content: Talk, Then Let AI Draft",
+      "area": "Q",
+      "area_name": "AI for presentations, photos & voice notes",
+      "promise": "A repeatable path from a five-minute voice note to a post, email or page.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/voice-notes-to-finished-content-talk-then-let-ai-draft.png",
+      "pdf_file": "Coaching-Codex_voice-notes-to-finished-content-talk-then-let-ai-draft.pdf",
+      "download_token": "QYBurPCgGWOV",
+      "download_page": "dl/voice-notes-to-finished-content-talk-then-let-ai-draft-QYBurPCgGWOV/",
+      "stripe_product_id": "prod_VmpzIdaWdqmo8z",
+      "stripe_payment_link": "https://buy.stripe.com/28EcMY9g06Uj88Ufvq8ww0J"
     }
   ],
   "bundles": [
