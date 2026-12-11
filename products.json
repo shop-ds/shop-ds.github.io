@@ -710,6 +710,22 @@
       "download_page": "dl/voice-notes-to-finished-content-talk-then-let-ai-draft-QYBurPCgGWOV/",
       "stripe_product_id": "prod_VmpzIdaWdqmo8z",
       "stripe_payment_link": "https://buy.stripe.com/28EcMY9g06Uj88Ufvq8ww0J"
+    },
+    {
+      "id": "CC-45",
+      "n": 45,
+      "slug": "client-onboarding-packs-forms-welcome-emails-and-kickoff",
+      "title": "Client Onboarding Packs: Forms, Welcome Emails and Kickoff",
+      "area": "R",
+      "area_name": "AI for client delivery & operations",
+      "promise": "Start every new client with the same clear, professional pack.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/client-onboarding-packs-forms-welcome-emails-and-kickoff.png",
+      "pdf_file": "Coaching-Codex_client-onboarding-packs-forms-welcome-emails-and-kickoff.pdf",
+      "download_token": "FTjXWx8dVVvF",
+      "download_page": "dl/client-onboarding-packs-forms-welcome-emails-and-kickoff-FTjXWx8dVVvF/",
+      "stripe_product_id": "prod_VnDNoxXcLoiKC3",
+      "stripe_payment_link": "https://buy.stripe.com/dRmeV68bW92r88Ugzu8ww0K"
     }
   ],
   "bundles": [
