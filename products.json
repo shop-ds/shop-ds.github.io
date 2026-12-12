@@ -726,6 +726,22 @@
       "download_page": "dl/client-onboarding-packs-forms-welcome-emails-and-kickoff-FTjXWx8dVVvF/",
       "stripe_product_id": "prod_VnDNoxXcLoiKC3",
       "stripe_payment_link": "https://buy.stripe.com/dRmeV68bW92r88Ugzu8ww0K"
+    },
+    {
+      "id": "CC-46",
+      "n": 46,
+      "slug": "project-briefs-and-scopes-that-prevent-scope-creep",
+      "title": "Project Briefs and Scopes That Prevent Scope Creep",
+      "area": "R",
+      "area_name": "AI for client delivery & operations",
+      "promise": "Write briefs and change-request replies that keep work in bounds.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/project-briefs-and-scopes-that-prevent-scope-creep.png",
+      "pdf_file": "Coaching-Codex_project-briefs-and-scopes-that-prevent-scope-creep.pdf",
+      "download_token": "JA5iqd6yWhal",
+      "download_page": "dl/project-briefs-and-scopes-that-prevent-scope-creep-JA5iqd6yWhal/",
+      "stripe_product_id": "prod_VnaaltsPzBaB5T",
+      "stripe_payment_link": "https://buy.stripe.com/7sYfZa9g05Qf2OAcje8ww0L"
     }
   ],
   "bundles": [
