@@ -742,6 +742,22 @@
       "download_page": "dl/project-briefs-and-scopes-that-prevent-scope-creep-JA5iqd6yWhal/",
       "stripe_product_id": "prod_VnaaltsPzBaB5T",
       "stripe_payment_link": "https://buy.stripe.com/7sYfZa9g05Qf2OAcje8ww0L"
+    },
+    {
+      "id": "CC-47",
+      "n": 47,
+      "slug": "meeting-follow-ups-that-get-action-recaps-emails-and-tasks",
+      "title": "Meeting Follow-Ups That Get Action: Recaps, Emails and Tasks",
+      "area": "R",
+      "area_name": "AI for client delivery & operations",
+      "promise": "Turn a meeting into a short recap, owners and dates, the same day.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/meeting-follow-ups-that-get-action-recaps-emails-and-tasks.png",
+      "pdf_file": "Coaching-Codex_meeting-follow-ups-that-get-action-recaps-emails-and-tasks.pdf",
+      "download_token": "dzk5mHYighsE",
+      "download_page": "dl/meeting-follow-ups-that-get-action-recaps-emails-and-tasks-dzk5mHYighsE/",
+      "stripe_product_id": "prod_VnxlPvSXzypmuN",
+      "stripe_payment_link": "https://buy.stripe.com/00wdR2csc5Qf2OA2IE8ww0M"
     }
   ],
   "bundles": [
