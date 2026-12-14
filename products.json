@@ -758,6 +758,22 @@
       "download_page": "dl/meeting-follow-ups-that-get-action-recaps-emails-and-tasks-dzk5mHYighsE/",
       "stripe_product_id": "prod_VnxlPvSXzypmuN",
       "stripe_payment_link": "https://buy.stripe.com/00wdR2csc5Qf2OA2IE8ww0M"
+    },
+    {
+      "id": "CC-48",
+      "n": 48,
+      "slug": "your-company-brain-a-searchable-knowledge-base-with-ai",
+      "title": "Your Company Brain: A Searchable Knowledge Base with AI",
+      "area": "R",
+      "area_name": "AI for client delivery & operations",
+      "promise": "Put policies, FAQs and how-we-do-it notes where you and your team can find them.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/your-company-brain-a-searchable-knowledge-base-with-ai.png",
+      "pdf_file": "Coaching-Codex_your-company-brain-a-searchable-knowledge-base-with-ai.pdf",
+      "download_token": "QNRtOhZuA3ar",
+      "download_page": "dl/your-company-brain-a-searchable-knowledge-base-with-ai-QNRtOhZuA3ar/",
+      "stripe_product_id": "prod_VoL1AqLSsVVdIb",
+      "stripe_payment_link": "https://buy.stripe.com/28E6oA77S7Yndte4QM8ww0N"
     }
   ],
   "bundles": [
