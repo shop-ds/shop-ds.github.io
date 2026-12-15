@@ -774,6 +774,22 @@
       "download_page": "dl/your-company-brain-a-searchable-knowledge-base-with-ai-QNRtOhZuA3ar/",
       "stripe_product_id": "prod_VoL1AqLSsVVdIb",
       "stripe_payment_link": "https://buy.stripe.com/28E6oA77S7Yndte4QM8ww0N"
+    },
+    {
+      "id": "CC-49",
+      "n": 49,
+      "slug": "performance-reviews-and-1-1s-fairer-prep-in-less-time",
+      "title": "Performance Reviews and 1:1s: Fairer Prep in Less Time",
+      "area": "R",
+      "area_name": "AI for client delivery & operations",
+      "promise": "Prep talking points and a written summary from facts you already have.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/performance-reviews-and-1-1s-fairer-prep-in-less-time.png",
+      "pdf_file": "Coaching-Codex_performance-reviews-and-1-1s-fairer-prep-in-less-time.pdf",
+      "download_token": "nxdzYQ5UfyMH",
+      "download_page": "dl/performance-reviews-and-1-1s-fairer-prep-in-less-time-nxdzYQ5UfyMH/",
+      "stripe_product_id": "prod_VoiFGNavDnbhb7",
+      "stripe_payment_link": "https://buy.stripe.com/fZucMY4ZK3I70Gs0Aw8ww0O"
     }
   ],
   "bundles": [
