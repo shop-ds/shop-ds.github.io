@@ -790,6 +790,22 @@
       "download_page": "dl/performance-reviews-and-1-1s-fairer-prep-in-less-time-nxdzYQ5UfyMH/",
       "stripe_product_id": "prod_VoiFGNavDnbhb7",
       "stripe_payment_link": "https://buy.stripe.com/fZucMY4ZK3I70Gs0Aw8ww0O"
+    },
+    {
+      "id": "CC-50",
+      "n": 50,
+      "slug": "cut-your-ai-bill-audit-your-tools-and-keep-only-what-you-use",
+      "title": "Cut Your AI Bill: Audit Your Tools and Keep Only What You Use",
+      "area": "S",
+      "area_name": "AI judgment, tools, language & tough talks",
+      "promise": "A simple inventory of subscriptions, overlaps and a keep-or-cancel pass.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/cut-your-ai-bill-audit-your-tools-and-keep-only-what-you-use.png",
+      "pdf_file": "Coaching-Codex_cut-your-ai-bill-audit-your-tools-and-keep-only-what-you-use.pdf",
+      "download_token": "NCoQCQbK4ngF",
+      "download_page": "dl/cut-your-ai-bill-audit-your-tools-and-keep-only-what-you-use-NCoQCQbK4ngF/",
+      "stripe_product_id": "prod_Vp5MCp4z3HnapS",
+      "stripe_payment_link": "https://buy.stripe.com/eVq7sEdwg1zZdtedni8ww0P"
     }
   ],
   "bundles": [
