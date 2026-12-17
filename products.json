@@ -806,6 +806,22 @@
       "download_page": "dl/cut-your-ai-bill-audit-your-tools-and-keep-only-what-you-use-NCoQCQbK4ngF/",
       "stripe_product_id": "prod_Vp5MCp4z3HnapS",
       "stripe_payment_link": "https://buy.stripe.com/eVq7sEdwg1zZdtedni8ww0P"
+    },
+    {
+      "id": "CC-51",
+      "n": 51,
+      "slug": "when-not-to-use-ai-a-decision-guide-for-owners-and-teams",
+      "title": "When Not to Use AI: A Decision Guide for Owners and Teams",
+      "area": "S",
+      "area_name": "AI judgment, tools, language & tough talks",
+      "promise": "Know which tasks stay human, and how to double-check the rest.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/when-not-to-use-ai-a-decision-guide-for-owners-and-teams.png",
+      "pdf_file": "Coaching-Codex_when-not-to-use-ai-a-decision-guide-for-owners-and-teams.pdf",
+      "download_token": "vB1O2XmNoMfn",
+      "download_page": "dl/when-not-to-use-ai-a-decision-guide-for-owners-and-teams-vB1O2XmNoMfn/",
+      "stripe_product_id": "prod_VpSiqcwmz13XKX",
+      "stripe_payment_link": "https://buy.stripe.com/28E5kwcsc1zZ1Kwab68ww0Q"
     }
   ],
   "bundles": [
