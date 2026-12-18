@@ -822,6 +822,22 @@
       "download_page": "dl/when-not-to-use-ai-a-decision-guide-for-owners-and-teams-vB1O2XmNoMfn/",
       "stripe_product_id": "prod_VpSiqcwmz13XKX",
       "stripe_payment_link": "https://buy.stripe.com/28E5kwcsc1zZ1Kwab68ww0Q"
+    },
+    {
+      "id": "CC-52",
+      "n": 52,
+      "slug": "translate-and-localize-for-us-uk-and-eu-customers",
+      "title": "Translate and Localize for US, UK and EU Customers",
+      "area": "S",
+      "area_name": "AI judgment, tools, language & tough talks",
+      "promise": "Adapt your copy for English variants and common EU languages, then have a native speaker check it.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/translate-and-localize-for-us-uk-and-eu-customers.png",
+      "pdf_file": "Coaching-Codex_translate-and-localize-for-us-uk-and-eu-customers.pdf",
+      "download_token": "PozoYdAG5ChN",
+      "download_page": "dl/translate-and-localize-for-us-uk-and-eu-customers-PozoYdAG5ChN/",
+      "stripe_product_id": "prod_VppzGG09M2CRjt",
+      "stripe_payment_link": "https://buy.stripe.com/6oUdR29g01zZ4WIfvq8ww0R"
     }
   ],
   "bundles": [
