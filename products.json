@@ -838,6 +838,22 @@
       "download_page": "dl/translate-and-localize-for-us-uk-and-eu-customers-PozoYdAG5ChN/",
       "stripe_product_id": "prod_VppzGG09M2CRjt",
       "stripe_payment_link": "https://buy.stripe.com/6oUdR29g01zZ4WIfvq8ww0R"
+    },
+    {
+      "id": "CC-53",
+      "n": 53,
+      "slug": "appointment-reminder-and-no-show-messages-that-stay-human",
+      "title": "Appointment, Reminder and No-Show Messages That Stay Human",
+      "area": "S",
+      "area_name": "AI judgment, tools, language & tough talks",
+      "promise": "A message bank for bookings, running late, reminders and cancellations.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/appointment-reminder-and-no-show-messages-that-stay-human.png",
+      "pdf_file": "Coaching-Codex_appointment-reminder-and-no-show-messages-that-stay-human.pdf",
+      "download_token": "DnmIHXYosh1f",
+      "download_page": "dl/appointment-reminder-and-no-show-messages-that-stay-human-DnmIHXYosh1f/",
+      "stripe_product_id": "prod_VqxazT8HYQexlC",
+      "stripe_payment_link": "https://buy.stripe.com/7sY8wI4ZK3I79cYcje8ww0S"
     }
   ],
   "bundles": [
