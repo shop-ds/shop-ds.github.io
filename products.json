@@ -854,6 +854,22 @@
       "download_page": "dl/appointment-reminder-and-no-show-messages-that-stay-human-DnmIHXYosh1f/",
       "stripe_product_id": "prod_VqxazT8HYQexlC",
       "stripe_payment_link": "https://buy.stripe.com/7sY8wI4ZK3I79cYcje8ww0S"
+    },
+    {
+      "id": "CC-54",
+      "n": 54,
+      "slug": "difficult-conversations-complaints-refunds-and-saying-no",
+      "title": "Difficult Conversations: Complaints, Refunds and Saying No with AI",
+      "area": "S",
+      "area_name": "AI judgment, tools, language & tough talks",
+      "promise": "Draft calm, fair replies for tense moments, then send them yourself.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/difficult-conversations-complaints-refunds-and-saying-no.png",
+      "pdf_file": "Coaching-Codex_difficult-conversations-complaints-refunds-and-saying-no.pdf",
+      "download_token": "m9ga55Nn3HQi",
+      "download_page": "dl/difficult-conversations-complaints-refunds-and-saying-no-m9ga55Nn3HQi/",
+      "stripe_product_id": "prod_VrKlqR2EEf3YwJ",
+      "stripe_payment_link": "https://buy.stripe.com/4gM14g3VG4Mb4WIcje8ww0T"
     }
   ],
   "bundles": [
