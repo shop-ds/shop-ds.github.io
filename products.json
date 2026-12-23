@@ -870,6 +870,22 @@
       "download_page": "dl/difficult-conversations-complaints-refunds-and-saying-no-m9ga55Nn3HQi/",
       "stripe_product_id": "prod_VrKlqR2EEf3YwJ",
       "stripe_payment_link": "https://buy.stripe.com/4gM14g3VG4Mb4WIcje8ww0T"
+    },
+    {
+      "id": "CC-55",
+      "n": 55,
+      "slug": "simple-client-agreements-draft-with-ai-then-get-legal-review",
+      "title": "Simple Client Agreements: Draft with AI, Then Get Legal Review",
+      "area": "S",
+      "area_name": "AI judgment, tools, language & tough talks",
+      "promise": "Start from your terms and a checklist; AI drafts, a qualified lawyer reviews.",
+      "price_usd": 2.7,
+      "cover": "assets/covers/simple-client-agreements-draft-with-ai-then-get-legal-review.png",
+      "pdf_file": "Coaching-Codex_simple-client-agreements-draft-with-ai-then-get-legal-review.pdf",
+      "download_token": "UlGtJERYTuYU",
+      "download_page": "dl/simple-client-agreements-draft-with-ai-then-get-legal-review-UlGtJERYTuYU/",
+      "stripe_product_id": "prod_Vri3z5ZQUZygRq",
+      "stripe_payment_link": "https://buy.stripe.com/4gMdR22RC1zZ1Kwab68ww0U"
     }
   ],
   "bundles": [
